@@ -1,0 +1,18 @@
+{
+  "loan_approval": {
+    "steps": [
+      "validate",
+      "rule_evaluation",
+      "decision"
+    ],
+    "required_fields": ["salary", "credit_score"]
+  },
+  "claim_processing": {
+    "steps": [
+      "validate",
+      "rule_evaluation",
+      "decision"
+    ],
+    "required_fields": ["claim_amount", "policy_id"]
+  }
+}

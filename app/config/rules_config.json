@@ -1,0 +1,12 @@
+{
+  "rules": [
+    {
+      "name": "salary_check",
+      "condition": "salary > 30000"
+    },
+    {
+      "name": "credit_check",
+      "condition": "credit_score > 650"
+    }
+  ]
+}
